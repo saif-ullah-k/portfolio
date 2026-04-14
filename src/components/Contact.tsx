@@ -44,7 +44,7 @@ export default function Contact() {
             <div className="space-y-6">
               {[
                 { label: "Email", value: "work@saifullahk.me", icon: "far fa-envelope" },
-                { label: "Location", value: "Sanghar, Sindh, Pakistan", icon: "fas fa-map-marker-alt" },
+                { label: "Location", value: "Karachi, Pakistan", icon: "fas fa-map-marker-alt" },
                 { label: "Phone", value: "+92 341 5626619", icon: "fas fa-phone" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-4 pb-6 border-b border-[--border] last:border-b-0 last:pb-0">
