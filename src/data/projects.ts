@@ -442,6 +442,7 @@ export const projects: Project[] = [
     mockupType: "dashboard",
     category: "Open Source",
     githubUrl: "https://github.com/saif-ullah-k/saas-dashboard",
+    images: ["/projects/saas-dashboard/cover.png"],
   },
   {
     id: "ecommerce-api",
@@ -492,6 +493,7 @@ export const projects: Project[] = [
     mockupType: "chat",
     category: "Open Source",
     githubUrl: "https://github.com/saif-ullah-k/realtime-chat",
+    images: ["/projects/realtime-chat/cover.png"],
   },
   {
     id: "task-manager-android",
@@ -517,6 +519,7 @@ export const projects: Project[] = [
     mockupType: "mobile",
     category: "Open Source",
     githubUrl: "https://github.com/saif-ullah-k/task-manager-android",
+    images: ["/projects/task-manager-android/cover.png"],
   },
 ];
 
