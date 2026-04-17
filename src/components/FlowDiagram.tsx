@@ -309,6 +309,33 @@ function CallApiFlow() {
   );
 }
 
+/* ------------------------------------------------------------------ */
+/*  E-Commerce API                                                    */
+/* ------------------------------------------------------------------ */
+
+function EcommerceApiFlow() {
+  const c = "#f59e0b";
+  return (
+    <svg viewBox="0 0 320 185" fill="none" className="w-full h-full">
+      <Node x={15} y={10} w={100} h={36} title="Client" sub="Web / Mobile" color={c} />
+      <Node x={135} y={10} w={110} h={36} title="REST API" sub="Express + JWT" color={c} pulse />
+      <Node x={260} y={10} w={50} h={36} title="Auth" sub="JWT" color={c} />
+      <Node x={15} y={75} w={90} h={36} title="Products" sub="Catalog" color={c} />
+      <Node x={115} y={75} w={90} h={36} title="Orders" sub="Tracking" color={c} pulse />
+      <Node x={215} y={75} w={95} h={36} title="Reviews" sub="Ratings" color={c} />
+      <Node x={70} y={140} w={180} h={36} title="PostgreSQL + Prisma ORM" color={c} pulse />
+      <Curve x1={115} y1={28} x2={135} y2={28} color={c} />
+      <Curve x1={245} y1={28} x2={260} y2={28} color={c} />
+      <Curve x1={160} y1={46} x2={60} y2={75} color={c} />
+      <Curve x1={190} y1={46} x2={160} y2={75} color={c} />
+      <Curve x1={220} y1={46} x2={260} y2={75} color={c} />
+      <Curve x1={60} y1={111} x2={130} y2={140} color={c} />
+      <Curve x1={160} y1={111} x2={160} y2={140} color={c} />
+      <Curve x1={260} y1={111} x2={190} y2={140} color={c} />
+    </svg>
+  );
+}
+
 const flowMap: Record<string, () => React.ReactNode> = {
   "ghl-marketplace": GHLFlow,
   "data-driver": DataDriverFlow,
@@ -320,6 +347,7 @@ const flowMap: Record<string, () => React.ReactNode> = {
   "safepay": SafepayFlow,
   "imessage-api": IMessageFlow,
   "call-api": CallApiFlow,
+  "ecommerce-api": EcommerceApiFlow,
 };
 
 export default function FlowDiagram({ projectId }: { projectId: string }) {
