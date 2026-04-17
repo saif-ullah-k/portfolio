@@ -22,6 +22,7 @@ export interface Project {
   mockupType: MockupType;
   category: string;
   liveUrl?: string;
+  githubUrl?: string;
   images?: string[];
 }
 
@@ -417,6 +418,106 @@ export const projects: Project[] = [
     mockupType: "api",
     category: "Full-Stack SaaS",
   },
+  {
+    id: "saas-dashboard",
+    title: "SaaS Dashboard",
+    tagline: "Open Source Full-Stack SaaS Starter",
+    description:
+      "Production-ready SaaS dashboard template built with Next.js, Prisma, and Tailwind CSS. Includes user management, analytics, project tracking, and role-based access control — ready for real-world use.",
+    fullDescription:
+      "A complete open-source SaaS dashboard starter that developers can fork and customize for their own products. Built with modern best practices: Next.js App Router, Prisma ORM for type-safe database queries, PostgreSQL for persistence, Tailwind CSS for styling, and TypeScript end-to-end.\n\nFeatures include user authentication, team management, project tracking with activity logs, analytics dashboards with charts, role-based permissions, and a responsive admin panel. The architecture is modular and scalable — add new features without breaking existing ones.\n\nPerfect as a starting point for indie hackers, startups, or agencies building their next SaaS. The code is clean, documented, and production-ready.",
+    features: [
+      "User authentication with secure session management",
+      "Team and member management with role-based access",
+      "Project tracking with activity logs and status",
+      "Analytics dashboard with interactive charts",
+      "Responsive admin panel with dark mode",
+      "Prisma ORM with type-safe database queries",
+      "Next.js App Router with server components",
+      "Tailwind CSS component library",
+    ],
+    tech: ["Next.js", "Prisma", "Tailwind CSS", "TypeScript", "PostgreSQL"],
+    gradient: "from-violet-500 via-purple-500 to-fuchsia-500",
+    accentColor: "#8b5cf6",
+    mockupType: "dashboard",
+    category: "Open Source",
+    githubUrl: "https://github.com/saif-ullah-k/saas-dashboard",
+  },
+  {
+    id: "ecommerce-api",
+    title: "E-Commerce API",
+    tagline: "Open Source REST API for E-Commerce",
+    description:
+      "Production-grade e-commerce REST API built with Express.js, Prisma, and TypeScript. Full product catalog, order management, reviews, JWT authentication, and role-based access control.",
+    fullDescription:
+      "A complete open-source e-commerce backend ready for any frontend — React, Next.js, mobile apps, or third-party integrations. Built with Express.js, Prisma ORM, PostgreSQL, and TypeScript for end-to-end type safety.\n\nFeatures include a full product catalog with categories, order management with status tracking, customer reviews and ratings, shopping cart persistence, JWT-based authentication, and role-based access control (admin, customer, seller).\n\nThe API follows REST best practices with consistent response structures, proper HTTP status codes, request validation, error handling, and rate limiting. Every endpoint is documented and tested.\n\nPerfect for anyone building an e-commerce platform who wants a solid backend foundation without reinventing the wheel.",
+    features: [
+      "Full product catalog with categories and search",
+      "Order management with status tracking",
+      "Customer reviews and ratings",
+      "Shopping cart with persistent storage",
+      "JWT-based authentication and refresh tokens",
+      "Role-based access control (admin, customer, seller)",
+      "Request validation with Zod schemas",
+      "Rate limiting and security headers",
+    ],
+    tech: ["Express.js", "Prisma", "TypeScript", "PostgreSQL", "JWT", "Zod"],
+    gradient: "from-orange-400 via-amber-500 to-yellow-500",
+    accentColor: "#f59e0b",
+    mockupType: "api",
+    category: "Open Source",
+    githubUrl: "https://github.com/saif-ullah-k/ecommerce-api",
+  },
+  {
+    id: "realtime-chat",
+    title: "Realtime Chat",
+    tagline: "Open Source Real-Time Chat App",
+    description:
+      "Real-time chat application built with React, Socket.io, and Node.js. Features multiple rooms, typing indicators, online user tracking, and instant message delivery.",
+    fullDescription:
+      "A complete real-time chat application showing how to build WebSocket-powered features properly. Built with React for the frontend, Socket.io for real-time communication, and Node.js with Express for the backend.\n\nUsers can join multiple chat rooms, send messages with instant delivery, see who's currently online, get typing indicators when others are typing, and view message history. Messages support text, emoji, and basic formatting.\n\nThe architecture demonstrates proper WebSocket patterns: room management, event-based messaging, connection lifecycle handling, reconnection logic, and clean state synchronization between clients.\n\nPerfect as a learning resource or starting point for building chat features into your own app — customer support widgets, community platforms, team collaboration tools, or multiplayer games.",
+    features: [
+      "Multiple chat rooms with join/leave",
+      "Real-time message delivery via WebSockets",
+      "Typing indicators when others are typing",
+      "Online user tracking per room",
+      "Message history with pagination",
+      "Reconnection logic for dropped connections",
+      "Clean React hooks-based state management",
+      "Socket.io event-based architecture",
+    ],
+    tech: ["React", "Socket.io", "Node.js", "Express", "WebSockets"],
+    gradient: "from-cyan-400 via-sky-500 to-blue-500",
+    accentColor: "#06b6d4",
+    mockupType: "chat",
+    category: "Open Source",
+    githubUrl: "https://github.com/saif-ullah-k/realtime-chat",
+  },
+  {
+    id: "task-manager-android",
+    title: "Task Manager Android",
+    tagline: "Open Source Android Task Manager",
+    description:
+      "Native Android task manager app built with Kotlin, Jetpack Compose, Room DB, and MVVM architecture. Follows Material 3 design guidelines with full offline support.",
+    fullDescription:
+      "A production-quality Android task manager app showcasing modern Android development patterns. Built with 100% Kotlin, Jetpack Compose for declarative UI, Room Database for persistence, and MVVM architecture for clean separation of concerns.\n\nUsers can create, edit, delete, and organize tasks with categories, priorities, due dates, and checklists. The app works fully offline with local SQLite storage via Room, and the reactive state flow ensures the UI always reflects current data.\n\nMaterial Design 3 theming provides dynamic colors, dark mode support, and smooth animations. The codebase demonstrates proper Android patterns: repository pattern, use cases, coroutines for async operations, StateFlow for reactive state, and dependency injection with Hilt.\n\nPerfect for developers learning modern Android or looking for a clean codebase to fork for their own apps.",
+    features: [
+      "Task creation with priority, due date, and categories",
+      "Checklists and subtasks per parent task",
+      "Full offline support with Room Database",
+      "Material Design 3 with dynamic colors",
+      "Dark mode and light mode",
+      "MVVM architecture with clean separation",
+      "Kotlin Coroutines and StateFlow for reactivity",
+      "Dagger Hilt for dependency injection",
+    ],
+    tech: ["Kotlin", "Jetpack Compose", "Room DB", "Material 3", "MVVM", "Hilt"],
+    gradient: "from-emerald-400 via-green-500 to-teal-500",
+    accentColor: "#10b981",
+    mockupType: "mobile",
+    category: "Open Source",
+    githubUrl: "https://github.com/saif-ullah-k/task-manager-android",
+  },
 ];
 
 export const categories = [
@@ -427,6 +528,7 @@ export const categories = [
   "Web Platform",
   "Backend",
   "Integrations",
+  "Open Source",
 ];
 
 export const skills = {

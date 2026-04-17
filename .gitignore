@@ -42,6 +42,14 @@ yarn-error.log*
 /src/app/test
 /src/app/cards
 
+# cloned github repos (not part of this project)
+/ecommerce-api
+/portfolio-website
+/realtime-chat
+/saas-dashboard
+/task-manager-android
+/saif-ullah-k
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

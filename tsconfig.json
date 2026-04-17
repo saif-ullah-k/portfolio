@@ -30,5 +30,5 @@
     ".next/dev/types/**/*.ts",
     "**/*.mts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", "ecommerce-api", "portfolio-website", "realtime-chat", "saas-dashboard", "task-manager-android", "saif-ullah-k"]
 }
